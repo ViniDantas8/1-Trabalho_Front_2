@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <!-- Meta tags Obrigatórias -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+
+  <title>Trabalho 1 - DESENVOLVIMENTO WEB FRONT-END 2</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Script&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oi&display=swap');
+  
+    .navbar-brand span {
+      font-size: 0.9rem;
+      color: #34393C;
+    }
+  
+    .icons-color {
+      fill: #34393C;
+    }
+  
+    .icons-color:hover {
+      fill: #34393ccb;
+    }
+  
+  
+    .container.main-first .splash {
+      background: url(imagens/Principal.jpg) no-repeat center center;
+      background-size: cover;
+      height: 600px;
+    }
+  
+    .container.main-first h1 {
+      font-family: 'Montserrat', sans-serif;
+      color: #ffffff;
+      font-size: 2.7rem;
+    }
+  
+  
+    .container.main-second h1 {
+      font-family: 'Montserrat', sans-serif;
+      color: #202126;
+      font-size: 1.3rem;
+    }
+  
+    .container.main-second p {
+      font-family: 'Montserrat', sans-serif;
+      color: #525751;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+  
+  
+  
+    .container.main-third h1 {
+      font-family: 'Montserrat', sans-serif;
+      color: #202126;
+      font-size: 1.3rem;
+    }
+  
+    .container.main-third p {
+      font-family: 'Montserrat', sans-serif;
+      color: #525751;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+  
+  
+    .container.main-room .title {
+      font-family: 'Montserrat', sans-serif;
+      color: #202126;
+      font-size: 1.3rem;
+    }
+  
+    .container.main-room .caption {
+      font-family: 'Montserrat', sans-serif;
+      color: #77E4BA;
+      font-size: 2rem;
+    }
+  
+    .container.main-room h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: #202126;
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+  
+    .container.main-room p {
+      font-family: 'Montserrat', sans-serif;
+      color: #525751;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+  
+  
+    .container.main-fifth h1 {
+      font-family: 'Montserrat', sans-serif;
+      color: #77E4BA;
+      font-size: 2.7rem;
+      line-height: 2.5rem;
+    }
+  
+    .container.main-fifth p {
+      font-family: 'Montserrat', sans-serif;
+      color: #77E4BA;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+  
+    .splash-one {
+      background: url(imagens/Footer-1.jpg) no-repeat center center;
+      background-size: cover;
+      max-width: 100%;
+      height: auto;
+    }
+  
+    .splash-two {
+      background: url(imagens/Footer-2.jpg) no-repeat center center;
+      background-size: cover;
+      max-width: 100%;
+      height: auto;
+    }
+  
+    .splash-three {
+      background: url(imagens/Footer-3.jpg) no-repeat center center;
+      background-size: cover;
+      max-width: 100%;
+      height: auto;
+    }
+  
+  
+    .footer {
+      background-color: #2C3339;
+    }
+  
+    .container.main-six p {
+      font-family: 'Montserrat', sans-serif;
+      color: #DDE0E5;
+      font-size: 0.7rem;
+      font-weight: 500;
+    }
+  
+    .container.main-six a {
+      color: #77E4BA;
+      text-decoration: none;
+    }
+  
+    .container.main-six a:hover {
+      color: #77E4BA;
+      text-decoration: underline;
+    }
+  
+  
+    .custom-button {
+      background-color: #77E4BA;
+      color: #1D5240;
+    }
+  
+    .custom-button:hover {
+      background-color: #03E1B8;
+      color: #000000;
+    }
+  
+    .background-color-bege {
+      background-color: #ECEBD6;
+    }
+  
+    .background-color-verde {
+      background-color: #77E4BA;
+    }
+  
+    .custom-line-verde {
+      height: 4px;
+      background-color: #77E4BA;
+      width: 100px;
+    }
+  
+    .custom-line-bege {
+      height: 4px;
+      background-color: #EAECD6;
+      width: 100px;
+    }
+  
+    .custom-line-thin {
+      height: 1px;
+      background-color: #ECEBD6;
+      width: 100%;
+      margin-bottom: 0.3rem;
+      margin-top: 0.3rem;
+    }
+  
+  
+    @media (max-width: 991.98px) {
+  
+      .container.main-fifth h1 {
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+      }
+    }
+  
+    @media (max-width: 767.98px) {
+  
+      .container.main-fifth p {
+        font-size: 0.8rem;
+      }
+  
+      .container.main-six p {
+        font-size: 0.7rem;
+      }
+    }
+  
+    @media (max-width: 575.98px) {
+  
+      .custom-button {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <div class="navbar bg-white fixed-top shadow-sm">
+      <div class="container d-flex justify-content-between">
+
+        <a href="#">
+          <svg class="icons-color ml-2" xmlns="http://www.w3.org/2000/svg" height="32" width="32" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--> <path d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" /></svg>
+        </a>
+
+        <a href="#" class="navbar-brand d-flex align-items-center">
+          <svg class="icons-color mr-2" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 512 512"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--> <path d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zm0-376c13.3 0 24 10.7 24 24l0 112c0 13.3-10.7 24-24 24s-24-10.7-24-24l0-112c0-13.3 10.7-24 24-24zM229.3 352a26.7 26.7 0 1 1 53.3 0 26.7 26.7 0 1 1 -53.3 0z" /></svg>
+          <svg class="icons-color mr-2" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--> <path d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z" /></svg>
+          <span class="font-weight-bold">(888) 263-1847</span>
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+
+  <div class="container main-first">
+    <section class="splash text-center">
+      <div class="d-flex justify-content-center align-items-center h-100 flex-column">
+        <img src="imagens/Logo.png" alt="logoLab" class="img-fluid mb-4">
+        <h1 class="text-capitalize font-weight-bold m-2">coworking made awesome.</h1>
+        <hr class="custom-line-bege mb-5">
+        <button type="button" class="btn custom-button w-25 p-2">Join Today</button>
+      </div>
+    </section>
+  </div>
+
+
+  <div class="container main-second">
+    <div class="row no-gutters">
+
+      <div class="col-lg-6">
+        <img src="imagens/Mesa.jpg" alt="Mesa" class="img-fluid">
+      </div>
+
+      <div class="col-lg-6 background-color-bege">
+        <div class="d-flex justify-content-center text-center flex-column h-100 p-4">
+
+          <h1 class="text-uppercase font-weight-bold mb-2 mt-5">coworking at lab</h1>
+          <hr class="custom-line-verde">
+          <p class="mt-2 mb-5">An alternative to home offices and coffee shops, Lab is more than an office, it`s a place
+            to be productive and connect with people while maintaining the flexibility small business owners need. A
+            clean, friendly
+            atmosphere with the amenities you need to work around people like you.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container main-third">
+    <div class="d-flex justify-content-center text-center flex-column background-color-verde pt-4 pb-4">
+      <h1 class="text-uppercase font-weight-bold mt-5">about lab coworking space</h1>
+      <hr class="custom-line-bege">
+    </div>
+
+    <div class="row no-gutters background-color-verde pb-5">
+
+      <div class="col-lg-6 text-capitalize text-center">
+        <p>centrally located in downtown phoenix</p>
+        <p>comfortable work areas</p>
+        <p>wireless community printer</p>
+        <p>small kitchen & break area</p>
+        <p>free wifi</p>
+        <p>use of the space for events (fee may apply)</p>
+      </div>
+
+      <div class="col-lg-6 text-capitalize text-center">
+        <p>cleaned and maintained daily</p>
+        <p>lounge/waiting area</p>
+        <p>office supplies</p>
+        <p>directly off of the light rail</p>
+        <p>free parking available</p>
+        <p>knowledgeable staff</p>
+      </div>
+
+    </div>
+  </div>
+
+
+  <div class="container main-room">
+    <div class="d-flex justify-content-center text-center flex-column background-color-bege pt-4">
+      <h1 class="title text-uppercase font-weight-bold mt-5">membership levels</h1>
+      <hr class="custom-line-verde">
+    </div>
+
+    <div class="row no-gutters background-color-bege">
+      <div class="col-lg-4 text-center pr-3 pl-3">
+        <h1 class="caption font-weight-bold mt-3">Desk</h1>
+        <h2>$200/month</h2>
+        <p>A dedicated desk + chair, access to Lab 24/7, your company name in the window, a company mailbox and one free
+          Unlimited membership.
+        </p>
+        <button type="button" class="btn custom-button mt-3 mb-4">Join Today</button>
+      </div>
+
+      <div class="col-lg-4 text-center pr-3 pl-3">
+        <h1 class="caption font-weight-bold mt-3">Unlimited</h1>
+        <h2>$50/month</h2>
+        <p>If you plan to come in a lot this is your best bet. Unlimited monthly access to our awesome open seating
+          areas, kitchen and work areas.
+        </p>
+        <button type="button" class="btn custom-button mt-3 mb-4">Join Today</button>
+      </div>
+
+      <div class="col-lg-4 text-center pr-3 pl-3">
+        <h1 class="caption font-weight-bold mt-3">Drop-in</h1>
+        <h2>$5/day</h2>
+        <p>Access to our comfortable open seating areas, kitchen and work areas. Great for occasional use or to give Lab
+          a try.
+        </p>
+        <button type="button" class="btn custom-button mt-3 mb-4">Join Today</button>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-center background-color-bege pr-3 pl-3 pt-4 pb-5">
+      <p class="mb-5">Non-profits and Students are always free. <u> Inquire about our 'Freebie' memberships. </u></p>
+    </div>
+  </div>
+
+
+  <div class="container main-fifth">
+    <section class="splash-one text-center">
+      <div class="d-flex justify-content-center align-items-center h-100 flex-column p-5">
+
+        <h1 class="font-weight-bold m-3">Life at Lab: Hot Dogs, Tattoos, and Tattoos to Promote Hot Dogs</h1>
+
+        <div class="date">
+          <hr class="custom-line-thin">
+          <p class="m-0">May 13, 2015</p>
+          <hr class="custom-line-thin">
+        </div>
+      </div>
+    </section>
+
+    <section class="splash-two text-center">
+      <div class="d-flex justify-content-center align-items-center h-100 flex-column p-5">
+
+        <h1 class="font-weight-bold m-3">So you Think You Can Freelance? - Part 2: Expectations</h1>
+
+        <div class="date">
+          <hr class="custom-line-thin">
+          <p class="m-0">February 12, 2015</p>
+          <hr class="custom-line-thin">
+        </div>
+      </div>
+    </section>
+
+    <section class="splash-three text-center">
+      <div class="d-flex justify-content-center align-items-center h-100 flex-column p-5">
+
+        <h1 class="font-weight-bold m-3">So you Think You Can Freelance? - Part 1: Don't Go It Alone</h1>
+
+        <div class="date">
+          <hr class="custom-line-thin">
+          <p class="m-0">February 11, 2015</p>
+          <hr class="custom-line-thin">
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+
+  <footer>
+    <div class="container main-six">
+      <div class="footer p-4">
+        <p class="ml-4">© Lab Lab Lab, LLC | 818 N. Central Ave. Phoenix, Arizona 85004 | (888) 263-1847 |
+          <a href="#">Privacy Policy</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript (Opcional) -->
+  <!-- jQuery primeiro, depois Popper.js, depois Bootstrap JS -->
+  <script src="js/jquery-3.6.4.slim.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
